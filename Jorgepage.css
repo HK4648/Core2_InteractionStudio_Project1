@@ -1,0 +1,83 @@
+body {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Jorge_Luis_Borges.jpg/250px-Jorge_Luis_Borges.jpg");
+}
+
+h2 {
+    color: white;
+    font-size: 110px;
+    font-family: "jacquarda bastarda 9", serif;
+    text-align: center;
+    background-color: black;
+    width: fit-content;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+img.image1 {
+    width: 500px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    margin-bottom: 0px;
+    filter: blur(3.5px);
+}
+
+img.image2 {
+    width: 500px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -750px;
+    margin-bottom: 50px;
+    filter: blur(3.5px);
+    opacity: 0%;
+}
+
+img.image2:hover {
+    opacity: 100%;
+    transition: 1.5s;
+    filter: blur(0px);
+}
+
+h3 {
+    margin-top: 0px;
+    text-align: center;
+    margin: auto;
+    color: white;
+    width: fit-content;
+    font-family: 'Google Sans Code', Courier, monospace;
+    font-size: 40px;
+    font-weight: 100;
+}
+
+a {
+    font-family: "jacquarda bastarda 9",'Courier New', Courier, monospace;
+    color: #a53dff;
+    background-color: white;
+    text-decoration: none;
+}
+
+.navigation {
+    font-size: 30px;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+span:hover {
+    font-weight: 800;
+}
+
+@media screen and (max-width: 600px) {
+    h2 {
+        font-size: 65px;
+    }
+    h3 {
+        font-size: 20px;
+    }
+    .navigation {
+        font-size: 25px;
+    }
+}

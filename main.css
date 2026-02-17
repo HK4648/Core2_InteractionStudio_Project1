@@ -1,0 +1,137 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: center;
+    font-family: "jacquarda bastarda 9", serif;
+    color: white;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    filter: blur(3.5px);
+}
+
+h1:hover {
+    filter: blur(0px);
+    cursor: url ("imagefolder/bookicon.jpeg"), auto;
+}
+
+.jorge {
+    color: white;
+}
+
+.jorge:hover {
+    color: rgb(202, 186, 225);
+}
+
+/* h2 {
+    font-size:200px;
+    text-align: center;
+    font-family: "jacquarda bastarda 9", serif;
+    filter: blur(3.5px);
+} */
+
+h3 {
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: normal;
+    filter: blur(3.5px);
+}
+
+h3:hover {
+    filter: blur(0px);
+}
+
+/*
+p {
+    font-size: 30px;
+    text-align: center;
+    font-optical-sizing:auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: normal;
+    filter: blur(3.5px);
+} */
+
+a {
+    font-family: "jacquarda bastarda 9",'Courier New', Courier, monospace;
+    color: white;
+    text-decoration: none;
+}
+
+.circular:hover {
+    color: pink;
+    font-size: larger;
+    filter: blur(0px);
+}
+.garden:hover {
+    color: rgb(183, 209, 234);
+    font-size: larger;
+    filter: blur(0px);
+}
+.sand:hover {
+    color: rgba(195, 217, 198);
+    font-size: larger;
+    filter: blur(0px);
+}
+
+
+.main_box {
+    font-family: 'Courier New', Courier, monospace;
+    margin: auto;
+    width: 50%;
+    filter: blur(3.5px);
+}
+
+.main_box a{
+    font-style: italic;
+    text-decoration: wavy underline;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+}
+
+img.image1 {
+    width: 400px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    filter: blur(3.5px);
+}
+
+img.image2 {
+    width: 400px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -550px;
+    margin-bottom: 50px;
+    filter: blur(3.5px);
+    opacity: 0%;
+}
+
+img.image2:hover {
+    opacity: 100%;
+    transition: 1s;
+    filter: blur(0px);
+}
+
+/*
+img {
+    opacity: 0%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -210px;
+}
+
+img:hover {
+    opacity: 100%;
+    transition: 1s;
+} */
